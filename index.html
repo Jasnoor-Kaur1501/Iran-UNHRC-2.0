@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IRAN | UNHRC Study Guide — Climate Displacement</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ir-green: #239f40;
+    --ir-red: #da0000;
+    --ir-gold: #f0c040;
+    --bg: #0a0c0f;
+    --surface: #111418;
+    --surface2: #181d22;
+    --border: rgba(255,255,255,0.08);
+    --border-accent: rgba(35,159,64,0.4);
+    --text: #e8eaed;
+    --text-muted: #8a9099;
+    --text-dim: #555e68;
+    --accent: #239f40;
+    --accent2: #f0c040;
+    --danger: #da0000;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* NAV */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(10,12,15,0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+    display: flex; align-items: center; gap: 0; overflow-x: auto;
+  }
+  nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 1rem 1.1rem;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+  }
+  nav a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  nav .logo {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 14px;
+    color: var(--accent);
+    margin-right: 1.5rem;
+    white-space: nowrap;
+    border-bottom: none !important;
+  }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, #0a0c0f 0%, #0d1a0f 50%, #0a0c0f 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 4rem 2rem 3rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 50% 0%, rgba(35,159,64,0.12) 0%, transparent 70%);
+  }
+  .flag-bar {
+    display: flex; justify-content: center; gap: 0; margin-bottom: 2rem;
+    border-radius: 4px; overflow: hidden;
+    width: 80px; margin: 0 auto 2rem;
+    box-shadow: 0 0 40px rgba(35,159,64,0.3);
+  }
+  .flag-bar div { height: 8px; flex: 1; }
+  .hero-label {
+    font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--accent); font-weight: 600; margin-bottom: 0.5rem;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 900; line-height: 1.15;
+    margin-bottom: 1rem;
+  }
+  .hero h1 span { color: var(--accent); }
+  .hero-sub {
+    color: var(--text-muted);
+    font-size: 14px; max-width: 600px; margin: 0 auto 2rem;
+    font-style: italic;
+  }
+  .badges { display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap; }
+  .badge {
+    padding: 0.35rem 1rem;
+    border-radius: 100px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .badge-green { background: rgba(35,159,64,0.15); border: 1px solid rgba(35,159,64,0.35); color: #5dd67a; }
+  .badge-gold { background: rgba(240,192,64,0.12); border: 1px solid rgba(240,192,64,0.3); color: #f0c040; }
+  .badge-red { background: rgba(218,0,0,0.12); border: 1px solid rgba(218,0,0,0.3); color: #ff6b6b; }
+
+  /* LAYOUT */
+  .container { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* SECTION */
+  section { padding: 3rem 0 2rem; border-bottom: 1px solid var(--border); }
+  section:last-child { border-bottom: none; }
+  .section-header { margin-bottom: 2rem; }
+  .section-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px; color: var(--accent); letter-spacing: 0.1em;
+    text-transform: uppercase; margin-bottom: 0.35rem;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.75rem; font-weight: 700;
+  }
+  .section-desc { color: var(--text-muted); margin-top: 0.5rem; font-size: 14px; }
+
+  /* CARDS */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  .card-title {
+    font-size: 13px; font-weight: 600; letter-spacing: 0.05em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 0.75rem;
+  }
+  .card-accent { border-left: 3px solid var(--accent); }
+  .card-gold { border-left: 3px solid var(--accent2); }
+  .card-red { border-left: 3px solid var(--danger); }
+
+  /* GRID */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  @media(max-width: 680px) {
+    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  }
+
+  /* MOTION TABS */
+  .motion-tabs { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+  .motion-tab {
+    padding: 0.5rem 1.2rem;
+    border-radius: 100px;
+    font-size: 12px; font-weight: 600;
+    cursor: pointer; transition: all 0.2s;
+    border: 1px solid var(--border);
+    background: transparent; color: var(--text-muted);
+  }
+  .motion-tab.active {
+    background: var(--accent); border-color: var(--accent); color: #000;
+  }
+  .motion-content { display: none; }
+  .motion-content.active { display: block; }
+
+  /* SPEECH BOX */
+  .speech-box {
+    background: var(--surface2);
+    border: 1px solid var(--border-accent);
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    position: relative;
+  }
+  .speech-box::before {
+    content: '"';
+    font-family: 'Playfair Display', serif;
+    font-size: 80px; line-height: 1;
+    color: var(--accent); opacity: 0.2;
+    position: absolute; top: 0.5rem; left: 1rem;
+  }
+  .speech-text { font-size: 14.5px; line-height: 1.9; }
+  .speech-meta {
+    margin-top: 1rem;
+    display: flex; gap: 1rem; align-items: center;
+    border-top: 1px solid var(--border);
+    padding-top: 0.75rem;
+  }
+  .speech-meta span { font-size: 11px; color: var(--text-dim); }
+  .speech-meta .tag { color: var(--accent2); font-weight: 600; }
+
+  /* ALLIES TABLE */
+  .ally-grid { display: grid; gap: 0.75rem; }
+  .ally-row {
+    display: grid;
+    grid-template-columns: 120px 90px 1fr;
+    gap: 1rem; align-items: start;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+  .ally-country { font-weight: 600; font-size: 13px; }
+  .ally-type {
+    font-size: 11px; font-weight: 600; letter-spacing: 0.05em;
+    text-transform: uppercase; padding: 0.2rem 0.6rem;
+    border-radius: 100px; text-align: center;
+    white-space: nowrap;
+  }
+  .type-ally { background: rgba(35,159,64,0.15); color: #5dd67a; }
+  .type-rival { background: rgba(218,0,0,0.15); color: #ff6b6b; }
+  .type-neutral { background: rgba(240,192,64,0.12); color: #f0c040; }
+  .ally-note { font-size: 13px; color: var(--text-muted); }
+
+  /* CHIT CHAT / POI */
+  .chit-grid { display: grid; gap: 0.75rem; }
+  .chit-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+  }
+  .chit-country { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent2); font-weight: 700; margin-bottom: 0.35rem; }
+  .chit-q { font-size: 13.5px; }
+
+  /* POI box */
+  .poi-box {
+    background: var(--surface2);
+    border: 1px solid rgba(240,192,64,0.25);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+  .poi-target { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent2); font-weight: 700; margin-bottom: 0.35rem; }
+  .poi-q { font-size: 13.5px; }
+
+  /* KEY FACTS */
+  .fact-row {
+    display: flex; gap: 1rem; align-items: flex-start;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+  }
+  .fact-row:last-child { border-bottom: none; }
+  .fact-key { color: var(--text-muted); min-width: 180px; font-size: 13px; }
+  .fact-val { color: var(--text); }
+
+  /* HIGHLIGHT */
+  em { color: var(--accent2); font-style: normal; font-weight: 600; }
+  strong { color: #fff; font-weight: 600; }
+
+  /* TIMELINE */
+  .timeline { position: relative; padding-left: 2rem; }
+  .timeline::before {
+    content: ''; position: absolute; left: 6px; top: 0; bottom: 0;
+    width: 1px; background: var(--border);
+  }
+  .tl-item { position: relative; margin-bottom: 1.25rem; }
+  .tl-dot {
+    position: absolute; left: -2.1rem; top: 4px;
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--accent); border: 2px solid var(--bg);
+  }
+  .tl-year { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--accent); font-weight: 700; margin-bottom: 0.2rem; }
+  .tl-text { font-size: 13.5px; color: var(--text-muted); }
+
+  /* STAT CARDS */
+  .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.75rem; }
+  .stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    text-align: center;
+  }
+  .stat-num { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; color: var(--accent); }
+  .stat-label { font-size: 12px; color: var(--text-muted); margin-top: 0.25rem; }
+
+  ul.styled { list-style: none; padding: 0; }
+  ul.styled li {
+    padding: 0.4rem 0 0.4rem 1.2rem;
+    position: relative;
+    font-size: 14px;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border);
+  }
+  ul.styled li:last-child { border-bottom: none; }
+  ul.styled li::before { content: '›'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+  ul.styled li strong { color: var(--text); }
+
+  .warn-box {
+    background: rgba(240,192,64,0.07);
+    border: 1px solid rgba(240,192,64,0.25);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    font-size: 13.5px;
+    margin-bottom: 1rem;
+  }
+  .warn-box .warn-head { color: var(--accent2); font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 0.4rem; }
+  .tip-box {
+    background: rgba(35,159,64,0.07);
+    border: 1px solid rgba(35,159,64,0.25);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    font-size: 13.5px;
+    margin-bottom: 1rem;
+  }
+  .tip-box .tip-head { color: var(--accent); font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 0.4rem; }
+
+  footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 12px;
+    color: var(--text-dim);
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 600px) {
+    .ally-row { grid-template-columns: 1fr; gap: 0.35rem; }
+    nav a { padding: 0.75rem 0.7rem; font-size: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#">🇮🇷 IRAN</a>
+  <a href="#overview">Overview</a>
+  <a href="#iran-stance">Iran's Stance</a>
+  <a href="#current">Iran Today</a>
+  <a href="#motions">Motions + Speeches</a>
+  <a href="#gsl">GSL Speeches</a>
+  <a href="#paperwork">Paperwork</a>
+  <a href="#allies">Allies & Rivals</a>
+  <a href="#chitchat">Chit-Chat Q&A</a>
+  <a href="#poi">POIs</a>
+  <a href="#global">Global Context</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="flag-bar">
+    <div style="background:#239f40;"></div>
+    <div style="background:#fff;"></div>
+    <div style="background:#da0000;"></div>
+  </div>
+  <div class="hero-label">MUN Study Guide · UNHRC</div>
+  <h1>Protecting Human Rights of<br><span>Climate-Displaced Populations</span></h1>
+  <p class="hero-sub">Portfolio: Islamic Republic of Iran · Delegate: Jasnoor Kaur</p>
+  <div class="badges">
+    <span class="badge badge-green">UNHRC Committee</span>
+    <span class="badge badge-gold">4 Motions</span>
+    <span class="badge badge-red">Developing Nation Bloc</span>
+  </div>
+</div>
+
+<!-- SECTION 1: AGENDA OVERVIEW -->
+<section id="overview">
+<div class="container">
+  <div class="section-header">
+    <div class="section-num">01 — Agenda Overview</div>
+    <div class="section-title">What This Agenda Is Actually About</div>
+    <div class="section-desc">Read this first — your foundation for everything else in committee.</div>
+  </div>
+
+  <div class="card card-accent">
+    <div class="card-title">The Core Problem</div>
+    <p>Climate change is displacing millions of people — floods, droughts, rising seas, desertification — yet international law does not formally recognize "climate refugees." The 1951 Refugee Convention only covers people fleeing persecution. Climate-displaced persons fall into a legal grey zone: no formal protection, no rights, no status. The UNHRC is tasked with fixing this gap.</p>
+  </div>
+
+  <div class="stat-grid" style="margin: 1.5rem 0;">
+    <div class="stat-card">
+      <div class="stat-num">216M</div>
+      <div class="stat-label">Internal climate migrants by 2050 (World Bank)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">21.5M</div>
+      <div class="stat-label">Displaced annually by weather disasters</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">0</div>
+      <div class="stat-label">Binding international treaties protecting climate refugees</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">1.5°C</div>
+      <div class="stat-label">Paris Agreement target; already breached in 2024</div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Key Legal Gaps</div>
+      <ul class="styled">
+        <li><strong>1951 Refugee Convention</strong> — excludes climate victims entirely</li>
+        <li><strong>Paris Agreement</strong> — mentions displacement but has no enforcement</li>
+        <li><strong>Sendai Framework</strong> — disaster risk only, not legal refugee status</li>
+        <li><strong>Guiding Principles on IDPs</strong> — not legally binding</li>
+        <li><strong>Statelessness</strong> — sinking island nations (Maldives, Tuvalu) will create stateless people with no legal protection</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Key Stakeholders Globally</div>
+      <ul class="styled">
+        <li><strong>UNHCR</strong> — mandate does not cover climate refugees</li>
+        <li><strong>IPCC</strong> — provides climate science underpinning displacement claims</li>
+        <li><strong>IOM</strong> — tracks migration data but lacks enforcement</li>
+        <li><strong>Pacific Island Forum</strong> — front-line nations demanding legal recognition</li>
+        <li><strong>Loss & Damage Fund (COP28, 2023)</strong> — new but underfunded</li>
+        <li><strong>Global Compact for Migration (2018)</strong> — voluntary, non-binding</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="warn-box">
+    <div class="warn-head">⚠ Key Distinction to Know</div>
+    <strong>IDP (Internally Displaced Person)</strong> — displaced within their own country. <strong>Refugee</strong> — crosses an international border. Most climate displacement is currently internal, which means UNHCR has even less jurisdiction. Iran should push for definitions that cover BOTH categories.
+  </div>
+</div>
+</section>
+
+<!-- SECTION 2: IRAN'S STANCE -->
+<section id="iran-stance">
+<div class="container">
+  <div class="section-header">
+    <div class="section-num">02 — Iran's Position</div>
+    <div class="section-title">Iran: Country Profile & Official Stance</div>
+    <div class="section-desc">Know your country inside-out. This is what you speak from.</div>
+  </div>
+
+  <div class="card card-gold" style="margin-bottom:1.5rem;">
+    <div class="card-title">Iran's Core Argument in One Paragraph</div>
+    <p>Iran is itself a victim of climate change and environmental degradation — facing severe desertification, water scarcity, and internal displacement — while being disproportionately harmed by Western sanctions that cripple its capacity to adapt. Iran argues that the international community must establish legally binding accountability frameworks that hold historically high-emission states (US, EU, UK) responsible for climate damage, provide financial and technical support to vulnerable nations, and formally recognize climate-displaced persons in international law — without allowing powerful states to weaponize climate conditionality against developing nations.</p>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Iran's Climate Situation — Domestic Facts</div>
+      <ul class="styled">
+        <li><strong>Desertification:</strong> Over 90 million hectares — 55% of Iran's total land area — are affected by desertification</li>
+        <li><strong>Lake Urmia:</strong> Once the 6th largest saltwater lake on Earth; has shrunk by ~90% since the 1970s — directly displacing communities</li>
+        <li><strong>Dust storms:</strong> Khuzestan, Sistan-Baluchestan and western provinces hit by severe sandstorms annually, forcing seasonal displacement</li>
+        <li><strong>Water crisis:</strong> Iran is one of the world's most water-stressed nations; 97 of 609 plains have reached critical groundwater depletion</li>
+        <li><strong>Internal climate migrants:</strong> Estimated hundreds of thousands displaced from rural areas to cities due to drought and land degradation</li>
+        <li><strong>Heat extremes:</strong> Persian Gulf temperatures recorded "wet-bulb" events in 2015 that were physiologically unsurvivable outdoors</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Iran's Political & Diplomatic Positioning</div>
+      <ul class="styled">
+        <li><strong>G77 + China bloc:</strong> Iran consistently votes with the Global South on climate finance and historical responsibility</li>
+        <li><strong>Anti-Western conditionality:</strong> Iran firmly opposes making climate aid conditional on political compliance — this is seen as imperialism</li>
+        <li><strong>Sanctions impact:</strong> US sanctions prevent Iran from accessing green technology, IMF climate funds, and clean energy imports — Iran calls this an environmental human rights violation</li>
+        <li><strong>MENA solidarity:</strong> Strong alignment with Algeria, Egypt, Sudan, Morocco on desertification and water rights as human rights</li>
+        <li><strong>Palestine framing:</strong> Iran often links environmental dispossession to political dispossession — Gaza's environmental collapse is cited as deliberate ecocide</li>
+        <li><strong>Non-interference principle:</strong> Iran opposes international monitoring frameworks that could be used to surveil or intervene in sovereign states</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-header" style="margin-top:2rem;">
+    <div class="section-title" style="font-size:1.2rem;">Iran's Historical Engagement with This Topic</div>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-year">1992</div>
+      <div class="tl-text">Iran signs the UNFCCC but argues that as a developing petro-state, it deserves differentiated responsibilities</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-year">2003–2010</div>
+      <div class="tl-text">Lake Urmia collapses dramatically; Iran begins domestic framing of water scarcity as a national security and human rights issue</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-year">2015</div>
+      <div class="tl-text">Iran signs Paris Agreement; submits NDC pledging 4% emissions reduction unconditionally and 12% if sanctions are lifted — explicitly linking sanctions to climate capacity</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-year">2019–2021</div>
+      <div class="tl-text">Iran experiences massive flooding (2019, 80 provinces affected, 10M displaced) and drought cycles simultaneously — raises at UN that this is climate injustice</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-year">2021–2023</div>
+      <div class="tl-text">Iran advocates at COP26/27/28 for Loss & Damage fund accessible to sanctioned states; argues climate finance conditionality is discriminatory</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-year">2024</div>
+      <div class="tl-text">UNHRC session: Iran co-sponsors resolutions on right to clean water as a fundamental human right; pushes for climate displacement to be included in existing human rights treaty bodies</div>
+    </div>
+  </div>
+
+  <div class="tip-box" style="margin-top:1.5rem;">
+    <div class="tip-head">💡 Iran's Signature Talking Points to Memorize</div>
+    <ul class="styled">
+      <li><strong>"Common but Differentiated Responsibilities"</strong> — developing nations must not bear the burden of pollution they didn't cause</li>
+      <li><strong>"Climate sanctions double injustice"</strong> — Western sanctions prevent Iran from both adapting to climate change AND accessing international climate funds</li>
+      <li><strong>"Desertification is a human rights crisis"</strong> — not just an environmental one</li>
+      <li><strong>"Sovereignty of legal frameworks"</strong> — Iran will not accept monitoring mechanisms that undermine state sovereignty</li>
+      <li><strong>"Lake Urmia is proof"</strong> — cite it whenever possible as a concrete domestic example</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<!-- SECTION 3: MOTIONS & SPEECHES -->
+<section id="motions">
+<div class="container">
+  <div class="section-header">
+    <div class="section-num">03 — Motions & 90-Second Speeches</div>
+    <div class="section-title">All 7 Motions: Breakdown + Speeches</div>
+    <div class="section-desc">Two sets of motions — your 4 portfolio-specific motions AND the 3 debate-round motions. Click to switch between them.</div>
+  </div>
+
+  <div style="display:flex; gap:0.5rem; margin-bottom:1rem; flex-wrap:wrap; align-items:center;">
+    <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.08em; color:var(--text-dim); font-weight:700; margin-right:0.5rem;">Portfolio Motions →</div>
+    <div class="motion-tabs" style="margin-bottom:0;">
+      <button class="motion-tab active" onclick="showMotion(1)">P-Motion 1</button>
+      <button class="motion-tab" onclick="showMotion(2)">P-Motion 2</button>
+      <button class="motion-tab" onclick="showMotion(3)">P-Motion 3</button>
+      <button class="motion-tab" onclick="showMotion(4)">P-Motion 4</button>
+    </div>
+  </div>
+  <div style="display:flex; gap:0.5rem; margin-bottom:1.5rem; flex-wrap:wrap; align-items:center;">
+    <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent2); font-weight:700; margin-right:0.5rem;">Debate Motions →</div>
+    <div class="motion-tabs" style="margin-bottom:0;">
+      <button class="motion-tab" onclick="showMotion(5)" style="border-color:rgba(240,192,64,0.3); color:#f0c040;">D-Motion 1</button>
+      <button class="motion-tab" onclick="showMotion(6)" style="border-color:rgba(240,192,64,0.3); color:#f0c040;">D-Motion 2</button>
+      <button class="motion-tab" onclick="showMotion(7)" style="border-color:rgba(240,192,64,0.3); color:#f0c040;">D-Motion 3</button>
+    </div>
+  </div>
+
+  <!-- MOTION 1 -->
+  <div class="motion-content active" id="m1">
+    <div class="card card-accent">
+      <div class="card-title">Motion 1 — International Accountability Framework</div>
+      <p><strong>What it proposes:</strong> Establish a binding international framework that holds states and actors accountable for protecting human rights of climate-displaced people.</p><br>
+      <p><strong>Iran's position:</strong> <em>STRONGLY SUPPORTS</em> — but with conditions. Iran wants accountability directed at historically high-emission Global North states. Iran will push to ensure the framework does not allow powerful states to use "accountability" as a pretext to interfere in developing nations' internal affairs. Iran wants the framework to include provisions against sanctions as climate barriers.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">Iran Should Push For</div>
+        <ul class="styled">
+          <li>Framework based on <strong>historical emissions responsibility</strong> — polluter pays principle</li>
+          <li>A <strong>Climate Justice Tribunal</strong> or special rapporteur with developing-nation representation</li>
+          <li>Explicit prohibition on <strong>unilateral sanctions</strong> that impair climate adaptation capacity</li>
+          <li>Technology transfer obligations from Global North to South</li>
+          <li>Accountability for non-state actors (fossil fuel corporations)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Iran Should Oppose</div>
+        <ul class="styled">
+          <li>Frameworks that allow <strong>interventionist monitoring</strong> of developing states</li>
+          <li>Conditionality — tying aid/protection to political behavior</li>
+          <li>Any language that shifts responsibility to developing nations</li>
+          <li>USA/EU-led frameworks without adequate developing-nation voting power</li>
+        </ul>
+      </div>
+    </div>
+    <div class="speech-box" style="margin-top:1rem;">
+      <div class="card-title" style="margin-bottom:1rem;">90-Second Speech — Motion 1</div>
+      <div class="speech-text">
+        <p>Honorable Chair, distinguished delegates —</p><br>
+        <p>The Islamic Republic of Iran rises in strong support of establishing an international accountability framework — for the simple reason that accountability without consequence is merely a suggestion.</p><br>
+        <p>Climate displacement is not an act of nature. It is the direct consequence of over a century of unchecked industrialization by a handful of wealthy nations. Iran, a country that has contributed less than one percent of cumulative global emissions, now watches as Lake Urmia — once the sixth-largest saltwater lake on Earth — has shrunk by ninety percent. As our western provinces are buried under dust storms. As hundreds of thousands of our own citizens are internally displaced by drought and desertification.</p><br>
+        <p>We support this framework — but we demand it be built on the principle of <em>Common but Differentiated Responsibilities</em>. Accountability must flow from where responsibility lies — from those who built their prosperity on carbon. Furthermore, this Council must recognize that unilateral economic sanctions imposed on developing nations are themselves a human rights violation — they strip states of the very tools needed to protect their climate-vulnerable populations.</p><br>
+        <p>Iran calls for a framework that names the polluters, compels the wealthy, and protects the displaced — not one that burdens the already burdened. Thank you.</p>
+      </div>
+      <div class="speech-meta">
+        <span class="tag">~90 seconds</span>
+        <span>Tone: Assertive, accusatory toward Global North, data-grounded</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOTION 2 -->
+  <div class="motion-content" id="m2">
+    <div class="card card-accent">
+      <div class="card-title">Motion 2 — Rising Sea Levels, Women & Children</div>
+      <p><strong>What it proposes:</strong> Address displacement from rising sea levels with special protection for women and children refugees.</p><br>
+      <p><strong>Iran's position:</strong> <em>SUPPORTS</em> with framing qualifications. Iran does not face immediate sea-level displacement (it is largely landlocked in vulnerable zones) but strongly supports protection of vulnerable groups. Iran will link this to its advocacy for Palestinian women and children displaced by conflict/environmental destruction, and align with MENA and Pacific island nations. Iran is cautious about Western states using "women's rights" framing to lecture Islamic nations.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">Iran Should Push For</div>
+        <ul class="styled">
+          <li>Gender-specific protections in any climate displacement legal instrument</li>
+          <li>Funding for women-led community relocation and adaptation programs</li>
+          <li>Recognition that <strong>women bear disproportionate burdens</strong> in climate disasters (water collection, food, childcare)</li>
+          <li>Protections for stateless women from sinking island nations</li>
+          <li>Linking sea-level displacement to the <em>Loss & Damage Fund</em> (COP28)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Strategic Notes</div>
+        <ul class="styled">
+          <li>Iran should <strong>not</strong> allow Western nations to use "women's rights" framing to criticize Islamic states' domestic policies</li>
+          <li>Counter with: "Iran has always protected its women and children; we reject selective outrage from states that arm conflicts displacing millions of women"</li>
+          <li>Build alliance with <strong>Bangladesh, Maldives, Indonesia, Vietnam</strong> — directly sea-level threatened</li>
+          <li>Maldives (Dhairya barot) is a natural ally here — support their leadership on this motion</li>
+        </ul>
+      </div>
+    </div>
+    <div class="speech-box" style="margin-top:1rem;">
+      <div class="card-title" style="margin-bottom:1rem;">90-Second Speech — Motion 2</div>
+      <div class="speech-text">
+        <p>Honorable Chair —</p><br>
+        <p>When the sea rises, it is not the powerful who drown first. It is women carrying children on their backs through floodwaters. It is girls pulled from school because their family has fled. It is mothers who watch their children starve when crops fail and wells run dry.</p><br>
+        <p>The Islamic Republic of Iran stands in full solidarity with the nations of the Pacific, the Bay of Bengal, and the low-lying coasts of our world who face annihilation not from war, but from the consequences of another's greed. The Maldives may one day cease to exist as a nation. Bangladesh loses land every monsoon season. And through it all, it is women and children who bear the greatest burden.</p><br>
+        <p>Iran calls on this Council to mandate gender-responsive protections in every climate displacement framework — not as an afterthought, but as the core of our legal architecture. We further call on the Loss and Damage Fund established at COP28 to be immediately scaled and made accessible to all nations, including those facing unilateral economic pressure from outside powers.</p><br>
+        <p>Protecting women and children from climate displacement is not a political statement. It is the most basic expression of human dignity. Iran will support any resolution that enshrines this without double standards. Thank you.</p>
+      </div>
+      <div class="speech-meta">
+        <span class="tag">~90 seconds</span>
+        <span>Tone: Humanitarian, emotional, ends with a principled rebuke of conditionality</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOTION 3 -->
+  <div class="motion-content" id="m3">
+    <div class="card card-accent">
+      <div class="card-title">Motion 3 — Desertification in MENA and Africa</div>
+      <p><strong>What it proposes:</strong> Address desertification in the Middle East, North Africa, and African Union as a direct driver of displacement and human rights violations.</p><br>
+      <p><strong>Iran's position:</strong> <em>EXTREMELY HIGH PRIORITY — this is Iran's home turf.</em> Iran is one of the most severely desertification-affected nations in the world. This motion is where Iran speaks from direct, lived national experience and should lead the bloc.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">Iran's Domestic Evidence (Use These!)</div>
+        <ul class="styled">
+          <li><strong>Lake Urmia:</strong> 90% shrinkage; 6M people in the region affected by salt dust storms causing respiratory disease and displacement</li>
+          <li><strong>Sistan-Baluchestan:</strong> One of Iran's most arid regions — severe poverty and displacement linked directly to desertification and Hamoun Lake drying up</li>
+          <li><strong>Wind of 120 Days:</strong> Seasonal sandstorms in Sistan last 4 months; entire villages are seasonally uninhabitable</li>
+          <li><strong>Dust storm sources:</strong> Iran identifies both domestic land mismanagement AND cross-border dust sources (Iraq, Syria) — demonstrating this is a transboundary issue requiring international cooperation</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Iran Should Push For</div>
+        <ul class="styled">
+          <li>A <strong>Regional Desertification Emergency Protocol</strong> for MENA and Sub-Saharan Africa</li>
+          <li>International funding for <strong>green belt / afforestation</strong> programs (like the African Great Green Wall)</li>
+          <li>Recognition of <strong>cross-border dust storms</strong> as a human rights and displacement issue requiring multilateral response</li>
+          <li>Explicit language that economic sanctions against affected nations violate their right to address desertification</li>
+          <li>Water-sharing agreements as instruments of human rights protection</li>
+        </ul>
+      </div>
+    </div>
+    <div class="speech-box" style="margin-top:1rem;">
+      <div class="card-title" style="margin-bottom:1rem;">90-Second Speech — Motion 3</div>
+      <div class="speech-text">
+        <p>Honorable Chair, distinguished delegates —</p><br>
+        <p>I speak today not from theory, but from the lived reality of my nation. Lake Urmia — once a jewel of the Middle East, the sixth-largest saltwater lake in the world — is now a salt flat. Six million Iranians who depended on that ecosystem breathe salt dust. Their farmlands are gone. Their livelihoods are gone. They are displaced — not by war, not by persecution — but by desertification. And yet they have no legal status. No protection. No recognition.</p><br>
+        <p>This is the reality across the Middle East, North Africa, and the African continent. The Sahara expands southward. The Arabian Peninsula becomes less inhabitable. The Sistan Basin loses its water to the vanishing Hamoun Lake. Entire communities are forced to move — and the world calls it migration, not displacement. It calls them migrants, not refugees.</p><br>
+        <p>The Islamic Republic of Iran calls on this Council to establish a regional emergency protocol specifically addressing desertification-driven displacement. We call for an expanded Great Green Wall initiative with binding funding commitments. And we demand that the international community recognize that desertification in the MENA region is not a regional problem — it is a global failure of accountability.</p><br>
+        <p>The desert is advancing. Our people cannot wait. Thank you.</p>
+      </div>
+      <div class="speech-meta">
+        <span class="tag">~90 seconds</span>
+        <span>Tone: Passionate, first-person national experience, urgent, coalition-building</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOTION 4 -->
+  <div class="motion-content" id="m4">
+    <div class="card card-accent">
+      <div class="card-title">Motion 4 — Strengthening Legal Frameworks for Climate-Displaced Persons</div>
+      <p><strong>What it proposes:</strong> Review and strengthen existing international law to better define and protect "climate-displaced persons," including the undocumented and stateless.</p><br>
+      <p><strong>Iran's position:</strong> <em>SUPPORTS strongly</em> — but is <em>cautious</em> about how definitions and monitoring mechanisms are structured. Iran wants legal frameworks that protect displaced people AND preserve state sovereignty. Iran will advocate for an expanded definition that includes internally displaced persons and stateless individuals, while opposing any framework that places conditions on receiving states' behavior.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">Iran Should Push For</div>
+        <ul class="styled">
+          <li>A <strong>new Protocol to the 1951 Refugee Convention</strong> covering climate displacement</li>
+          <li>Recognition of <strong>stateless climate-displaced persons</strong> as a distinct category deserving automatic protection</li>
+          <li>Closing the loophole for <strong>undocumented</strong> climate-displaced persons — documentation should not be a prerequisite for human rights</li>
+          <li>Non-refoulement obligations extended to climate displacement</li>
+          <li>Binding financial commitments from high-emission states to receiving countries</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Iran Should Oppose / Be Cautious Of</div>
+        <ul class="styled">
+          <li>Any mechanism allowing international bodies to <strong>override sovereign decisions</strong> on displacement</li>
+          <li>Western states using expanded refugee definitions to extract political concessions from developing nations hosting displaced persons</li>
+          <li>Definitions that could be retroactively used against Iran regarding its own treatment of Afghan refugees (Iran hosts 3–4M Afghan refugees — largest in region)</li>
+          <li>"Statelessness" frameworks that don't account for the Palestinian stateless situation</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tip-box">
+      <div class="tip-head">💡 Iran's Ace Card — Afghan Refugees</div>
+      Iran hosts between 3–4 million Afghan refugees — one of the largest refugee-hosting nations in the world, with limited international support and under heavy sanctions. Use this to demonstrate that Iran already bears a massive refugee burden and deserves financial and legal support, not lectures, from the Global North.
+    </div>
+    <div class="speech-box" style="margin-top:1rem;">
+      <div class="card-title" style="margin-bottom:1rem;">90-Second Speech — Motion 4</div>
+      <div class="speech-text">
+        <p>Honorable Chair —</p><br>
+        <p>The Islamic Republic of Iran currently hosts between three and four million Afghan refugees — one of the largest refugee-hosting populations on Earth. We do this with limited resources, under the crushing weight of unilateral sanctions, and with minimal international assistance. We do not lecture the world about burden-sharing. We demonstrate it.</p><br>
+        <p>And yet the very people we shelter — including those displaced by Afghanistan's climate collapse, its droughts, its floods — have no formal legal status under international law as climate refugees. They exist in legal limbo. The 1951 Refugee Convention was written for a different world. That world no longer exists.</p><br>
+        <p>Iran calls for a substantive reform of international legal frameworks: a new protocol that explicitly defines and protects climate-displaced persons; that guarantees rights to the stateless and undocumented; and that closes every loophole that allows the wealthy world to ignore those who arrive at their borders having lost everything to a crisis they did not create.</p><br>
+        <p>But let us be clear: any new legal framework must be built on the principle of sovereign equality. It must not become a tool for powerful states to impose conditionality or intervene in the domestic affairs of receiving nations. Legal protection, yes. Political leverage, never. Thank you.</p>
+      </div>
+      <div class="speech-meta">
+        <span class="tag">~90 seconds</span>
+        <span>Tone: Authority from experience (Afghan refugees), reform-focused, sovereignty-protective</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════
+       DEBATE-ROUND MOTIONS
+  ════════════════════════════════════════════════════ -->
+
+  <!-- DEBATE MOTION 1 -->
+  <div class="motion-content" id="m5">
+    <div class="card" style="border-left:3px solid var(--accent2); background:rgba(240,192,64,0.04); margin-bottom:1rem;">
+      <div class="card-title" style="color:var(--accent2);">Debate Motion 1 — Causes of Displacement, Disproportionate Impacts & Failures in Global Accountability</div>
+      <p><strong>What this debate covers:</strong> Why does climate displacement happen? Who bears the disproportionate burden? Where has the international system failed to hold anyone accountable? This is a diagnostic, blame-assignment motion — establishing facts and responsibility before solutions are discussed in later motions.</p><br>
+      <p><strong>Iran's strategic position:</strong> <em>This is Iran's strongest motion.</em> Iran is living proof of all three: the causes (emissions from the Global North), the disproportionate impact (MENA, Global South), and the accountability failure (no binding framework, no consequences for polluters). Lead this debate. You have the evidence. Use it.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">Causes Iran Must Highlight</div>
+        <ul class="styled">
+          <li><strong>Historical emissions:</strong> G7 nations responsible for ~50% of cumulative global CO₂ since industrialization — the causal link to displacement is documented and direct</li>
+          <li><strong>Desertification:</strong> Expanding Sahara, drying of the Arabian Peninsula, collapse of water systems — accelerated by anthropogenic warming, not natural variation</li>
+          <li><strong>Sea-level rise:</strong> Thermal expansion + ice melt driven by emissions — already submerging Pacific atolls and Bangladesh coastline</li>
+          <li><strong>Permafrost thaw, extreme heat events, intensified cyclones:</strong> All attribution-scientifically linked to emission patterns of wealthy industrialized states</li>
+          <li><strong>Compound crises:</strong> Climate + conflict + sanctions = triple vulnerability for nations like Iran, Sudan, and Afghanistan</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Disproportionate Impacts Iran Must Name</div>
+        <ul class="styled">
+          <li><strong>Africa:</strong> Less than 4% of global emissions, faces the most severe displacement projections — up to 216 million internal migrants by 2050</li>
+          <li><strong>MENA:</strong> Iran, Iraq, Syria — simultaneously hit by desertification, water scarcity, heat extremes, and geopolitical conflict — all worsened by climate</li>
+          <li><strong>Small Island States:</strong> Maldives, Tuvalu — existential threat, may cease to exist as sovereign nations within decades</li>
+          <li><strong>South Asia:</strong> Bangladesh, Pakistan — extreme climate events displacing tens of millions, with Pakistan's 2022 floods displacing 33 million alone</li>
+          <li><strong>Iran specifically:</strong> Lake Urmia lost 90% of its area; Sistan's 120-day wind seasons; 97 of 609 plains at critical groundwater depletion — all documented, all displacing people with no legal protection</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:1rem;">
+      <div class="card-title">Failures in Global Accountability — Iran's Core Argument</div>
+      <ul class="styled">
+        <li><strong>No binding climate refugee definition:</strong> The 1951 Refugee Convention has not been updated in 75 years — climate-displaced persons remain legally invisible</li>
+        <li><strong>Paris Agreement has no enforcement:</strong> NDCs are voluntary; countries that miss targets face no consequences</li>
+        <li><strong>Loss and Damage Fund underfunded:</strong> Created at COP28 (2023) but pledges remain voluntary and grossly insufficient relative to the scale of damage</li>
+        <li><strong>No climate justice tribunal:</strong> No international body can compel a high-emission state to compensate a displaced population — legal vacuum</li>
+        <li><strong>Sanctions as accountability failure:</strong> The same states that caused climate change impose sanctions preventing developing nations from adapting — this is a double accountability failure that this committee must name</li>
+        <li><strong>Corporate impunity:</strong> Fossil fuel companies were aware of climate risks since the 1970s — no international mechanism holds them accountable for displacement they foreseeably caused</li>
+      </ul>
+    </div>
+
+    <div class="speech-box" style="margin-top:1rem;">
+      <div class="card-title" style="margin-bottom:1rem;">90-Second Speech — Debate Motion 1</div>
+      <div class="speech-text">
+        <p>Honorable Chair, distinguished delegates —</p><br>
+        <p>Before we can solve a crisis, we must be honest about who caused it. And so Iran asks this Council to look clearly at what the evidence shows.</p><br>
+        <p>The displacement of millions across Africa, South Asia, the Pacific, and the Middle East is not an act of God. It is the measurable consequence of over a century of unchecked industrial emissions by a small group of wealthy nations. The science is settled. The attribution is established. The G7 alone is responsible for approximately fifty percent of the cumulative emissions driving the warming that now displaces people every day.</p><br>
+        <p>And yet not one of those nations faces a binding obligation to compensate a single displaced family. The Loss and Damage Fund exists on paper. The Paris Agreement commits to nothing enforceable. The 1951 Refugee Convention does not recognize a single climate refugee. This is not a gap. This is a designed failure — a system built by the powerful to protect themselves from accountability.</p><br>
+        <p>Iran — a nation that has contributed less than one percent of cumulative global emissions — watches its lake disappear. Watches its farmers leave. Watches its people breathe salt dust where water used to be. And we are told there is no legal mechanism to seek redress. No framework. No forum. No accountability.</p><br>
+        <p>That ends here. Iran calls on this Council to name the cause, name the responsible parties, and build the accountability that has been denied for decades. Thank you.</p>
+      </div>
+      <div class="speech-meta">
+        <span class="tag">~90 seconds</span>
+        <span>Tone: Prosecutorial — establish facts, assign responsibility, demand accountability</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- DEBATE MOTION 2 -->
+  <div class="motion-content" id="m6">
+    <div class="card" style="border-left:3px solid var(--accent2); background:rgba(240,192,64,0.04); margin-bottom:1rem;">
+      <div class="card-title" style="color:var(--accent2);">Debate Motion 2 — Effectiveness & Limitations of Existing Legal Frameworks; Need for Comprehensive Mechanisms</div>
+      <p><strong>What this debate covers:</strong> A legal audit — what frameworks currently exist, what they actually do (and fail to do), and what a genuinely comprehensive protection mechanism would need to include. This is the bridge motion between diagnosing the problem (D-Motion 1) and proposing solutions (D-Motion 3).</p><br>
+      <p><strong>Iran's strategic position:</strong> <em>Strongly engage.</em> Iran wants this debate to conclude that existing frameworks are fundamentally inadequate — not just in need of tweaking — and that a new, binding, comprehensive instrument is required. Iran should use its experience hosting Afghan refugees under no adequate legal framework as the central example of the system's failure.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:1rem;">
+      <div class="card-title">Existing Frameworks — What They Cover and What They Miss</div>
+      <div class="grid-2" style="margin-top:0.75rem;">
+        <div>
+          <div style="font-size:12px; color:var(--accent); font-weight:700; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:0.5rem;">What Exists</div>
+          <ul class="styled">
+            <li><strong>1951 Refugee Convention + 1967 Protocol:</strong> Protects those fleeing persecution — completely silent on climate. Iran's position: must be updated with a new Protocol</li>
+            <li><strong>Paris Agreement (2015):</strong> Preamble acknowledges displacement; zero binding protection mechanisms</li>
+            <li><strong>Sendai Framework (2015–2030):</strong> Disaster risk reduction — non-binding, no refugee status provisions</li>
+            <li><strong>Global Compact on Refugees (2018):</strong> Voluntary, mentions climate language, no enforcement</li>
+            <li><strong>Global Compact for Migration (2018):</strong> Voluntary, mentions climate migrants — not refugees</li>
+            <li><strong>Kampala Convention (2009):</strong> Africa-only binding IDP protection — Iran cites this as proof a binding regional model works</li>
+            <li><strong>Nansen Initiative / Platform on Disaster Displacement:</strong> Non-binding, cross-border disaster displacement — good model but needs legal teeth</li>
+            <li><strong>Loss and Damage Fund (COP28, 2023):</strong> Exists, severely underfunded, no binding contribution schedule</li>
+          </ul>
+        </div>
+        <div>
+          <div style="font-size:12px; color:var(--danger); font-weight:700; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:0.5rem;">Critical Gaps</div>
+          <ul class="styled">
+            <li><strong>No legal definition</strong> of "climate refugee" or "climate-displaced person" in any binding instrument</li>
+            <li><strong>No non-refoulement obligation</strong> for climate-displaced persons crossing international borders</li>
+            <li><strong>Stateless persons</strong> from disappearing island nations have zero legal protection pathway</li>
+            <li><strong>Undocumented displaced persons</strong> — documentation loss during displacement events means people can't prove their status</li>
+            <li><strong>Internal displacement</strong> (the majority of climate displacement) is governed only by non-binding Guiding Principles</li>
+            <li><strong>No binding financial obligation</strong> on high-emission states to fund protection of those they displace</li>
+            <li><strong>No enforcement body</strong> — no tribunal, no special rapporteur with teeth, no sanctions on non-compliant states</li>
+            <li><strong>Sanctions loophole:</strong> No framework prohibits coercive economic measures that impair climate adaptation capacity</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">What Iran Argues a Comprehensive Mechanism Must Include</div>
+        <ul class="styled">
+          <li>A <strong>binding Protocol to the 1951 Convention</strong> defining climate-displaced persons and triggering non-refoulement</li>
+          <li>An <strong>expanded UNHCR mandate</strong> with resources to handle climate displacement</li>
+          <li>A <strong>Special Rapporteur</strong> with investigatory power and access to member states</li>
+          <li><strong>Binding financial contributions</strong> to Loss and Damage Fund — proportional to historical emissions, not voluntary</li>
+          <li>Explicit <strong>statelessness protections</strong> for citizens of states that may cease to exist</li>
+          <li><strong>Technology transfer</strong> from high-emission to vulnerable states as a legal obligation, not aid</li>
+          <li>Prohibition on <strong>coercive measures</strong> that impair states' climate adaptation capacity</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Iran's Lived Evidence of Framework Failure</div>
+        <ul class="styled">
+          <li>Iran hosts <strong>3–4 million Afghan refugees</strong> — many displaced by drought, floods, and land degradation (climate factors) yet classified only as conflict refugees or economic migrants</li>
+          <li>Under existing frameworks, Iran receives <strong>no compensation, no burden-sharing payment</strong> from high-emission states for hosting populations displaced partly by climate</li>
+          <li>Iran cannot access <strong>IMF or World Bank climate funds</strong> due to sanctions — a direct demonstration that financial frameworks are inaccessible to sanctioned states</li>
+          <li>Iran's own internally displaced people (from Lake Urmia drying, Sistan dust) have <strong>no international legal status</strong> whatsoever — Guiding Principles on IDPs are not binding</li>
+          <li>Use this: <em>"Iran is the proof that every gap in every existing framework is not theoretical. It is lived. It is real. It is happening today."</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="speech-box" style="margin-top:1rem;">
+      <div class="card-title" style="margin-bottom:1rem;">90-Second Speech — Debate Motion 2</div>
+      <div class="speech-text">
+        <p>Honorable Chair —</p><br>
+        <p>The Islamic Republic of Iran has spent years navigating international legal frameworks designed for a world that no longer exists. And we can tell this Council, with the authority of lived experience: the existing architecture is not merely insufficient. It is structurally incapable of addressing climate displacement.</p><br>
+        <p>The 1951 Refugee Convention is seventy-five years old. The Sendai Framework is voluntary. The Paris Agreement's preamble mentions displacement but creates nothing to address it. The Global Compact for Migration is aspirational. The Loss and Damage Fund has pledges but no binding contribution schedule and no guaranteed access for sanctioned states.</p><br>
+        <p>Iran currently hosts between three and four million Afghan refugees. Among them are people displaced not only by conflict but by drought, by desertification, by land that no longer grows food. Under international law, these people do not exist as climate-displaced persons. They receive no climate protection. Iran receives no climate burden-sharing payment from the nations whose emissions contributed to the conditions that drove these people to our border.</p><br>
+        <p>This is the gap. It is not a technicality. It is a catastrophic failure of the international legal order to keep pace with the world it governs.</p><br>
+        <p>Iran calls for a new, binding, comprehensive legal instrument — not another voluntary framework, not another aspirational compact — a protocol with teeth, with enforcement, with financial obligation, and with access for every vulnerable nation regardless of its geopolitical status. The time for studying the gap is over. The time to fill it is now. Thank you.</p>
+      </div>
+      <div class="speech-meta">
+        <span class="tag">~90 seconds</span>
+        <span>Tone: Legal authority + lived testimony — methodical dismantling of existing frameworks, ends with a hard demand</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- DEBATE MOTION 3 -->
+  <div class="motion-content" id="m7">
+    <div class="card" style="border-left:3px solid var(--accent2); background:rgba(240,192,64,0.04); margin-bottom:1rem;">
+      <div class="card-title" style="color:var(--accent2);">Debate Motion 3 — Solution to the Agenda</div>
+      <p><strong>What this debate covers:</strong> The solution motion — where the committee moves from diagnosing and critiquing to actually proposing what should be done. This is where Iran shapes the resolution. Every solution Iran proposes must be binding, equitable, sovereignty-respecting, and explicitly address the sanctions barrier.</p><br>
+      <p><strong>Iran's strategic position:</strong> <em>This is your DR-drafting moment.</em> Iran should come in with a clear package of solutions already written (use Section 10 — Paperwork). The goal is to ensure that the final resolution reflects Iran's core demands: polluter-pays accountability, unconditional climate finance, legal recognition of climate refugees, and anti-conditionality language. Build the coalition in D-Motions 1 and 2, then close it here.</p>
+    </div>
+
+    <div class="warn-box">
+      <div class="warn-head">⚠ Strategic Note for Solution Motion</div>
+      Western delegations will propose solutions that sound progressive but embed conditionality and monitoring mechanisms that can be turned against developing nations. Iran's job is to <strong>shape the solution's architecture</strong>, not just agree with progressive-sounding language. Watch for: monitoring bodies without consent requirements, finance with political conditions, accountability that only runs downward (from South to North compliance) rather than upward (from North's historical responsibility).
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">Iran's Solution Package — Short Version</div>
+        <ul class="styled">
+          <li><strong>Solution 1 — Legal Status:</strong> New Protocol to the 1951 Convention defining "climate-displaced person" and triggering automatic non-refoulement protections across all member states</li>
+          <li><strong>Solution 2 — Financial Accountability:</strong> Binding minimum contribution to Loss and Damage Fund calculated on cumulative historical emissions per capita — not voluntary, not negotiable</li>
+          <li><strong>Solution 3 — Institutional Mandate:</strong> UNHCR mandate formally expanded to cover climate displacement; Special Rapporteur created with investigatory power</li>
+          <li><strong>Solution 4 — Statelessness:</strong> Automatic temporary protection status for citizens of states where over 50% of inhabited territory becomes uninhabitable due to sea-level rise</li>
+          <li><strong>Solution 5 — Technology Transfer:</strong> Binding obligation on high-emission states to transfer green adaptation technology to climate-vulnerable developing nations at cost or below</li>
+          <li><strong>Solution 6 — Anti-Coercion:</strong> Explicit prohibition in the resolution on unilateral coercive economic measures that impair states' capacity to adapt to climate change</li>
+          <li><strong>Solution 7 — Regional Mechanisms:</strong> Regional Climate Displacement Early Warning System for MENA and Africa; funding for the African Great Green Wall and MENA anti-desertification programs</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">How to Win the Solution Debate</div>
+        <ul class="styled">
+          <li><strong>Come prepared:</strong> Have working paper language ready from Section 10. Be the bloc that has draft clauses — others negotiate around you, not the other way around</li>
+          <li><strong>Frame every Western solution as incomplete:</strong> "We welcome this clause but note it lacks any enforcement mechanism" / "This proposal is meaningless without binding financial commitments"</li>
+          <li><strong>Use the Kampala Convention as your model:</strong> It's binding, it's regional, it protects IDPs — proof that binding frameworks are achievable and don't collapse under sovereignty concerns</li>
+          <li><strong>Anti-conditionality is non-negotiable:</strong> If any solution clause conditions finance or protection on political behavior, Iran treats this as a dealbreaker and builds the bloc to defeat it</li>
+          <li><strong>Coalition pitch for solution phase:</strong> To wavering middle-ground states — "A solution that doesn't include binding finance is just a promise. And you know what promises from wealthy nations are worth."</li>
+          <li><strong>Close with the human cost:</strong> Return to the individual — the farmer who left Lake Urmia, the Bangladeshi woman carrying children through floodwater — solutions must be measured against real people</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card card-gold" style="margin-top:1rem;">
+      <div class="card-title">Iran's Red Lines in the Solution Motion</div>
+      <ul class="styled">
+        <li>No solution that makes climate finance or refugee protection <strong>conditional on political compliance</strong> — Iran will block this</li>
+        <li>No monitoring body that can <strong>enter, investigate, or sanction a member state</strong> without that state's consent — sovereignty is absolute</li>
+        <li>No framework that treats <strong>current emitters equally to historical emitters</strong> — the polluter pays principle must be the foundation</li>
+        <li>Any solution must explicitly state that <strong>unilateral economic sanctions cannot be used</strong> to exclude states from climate protection mechanisms</li>
+        <li>Solutions must be <strong>universally accessible</strong> — if a sanctioned state cannot access the Loss and Damage Fund, that solution is not a solution for Iran</li>
+      </ul>
+    </div>
+
+    <div class="speech-box" style="margin-top:1rem;">
+      <div class="card-title" style="margin-bottom:1rem;">90-Second Speech — Debate Motion 3</div>
+      <div class="speech-text">
+        <p>Honorable Chair, distinguished delegates —</p><br>
+        <p>We have named the causes. We have exposed the failures. Now this Council must do the hardest thing: produce solutions that are not merely words, but obligations. Not aspirations, but law. Not suggestions to the powerful, but demands upon them.</p><br>
+        <p>Iran's position is clear. We support a binding Protocol to the 1951 Refugee Convention that legally recognizes every person displaced by climate change — stateless, undocumented, or internally displaced — as deserving of international protection. We support a Loss and Damage Fund with binding contribution schedules, calculated on the simple principle that those who emitted the most must pay the most. We support an expanded UNHCR mandate, a Special Rapporteur with real investigatory power, and a regional mechanism for the Middle East and Africa that treats desertification as the displacement emergency it is.</p><br>
+        <p>And we insist on one thing that some delegations will find uncomfortable: any solution that cannot be accessed by sanctioned states is not a universal solution. It is a selective one. If the Loss and Damage Fund requires access through Western-controlled financial institutions that bar Iran from participating — that fund does not exist for Iran's people. And Iran's people deserve the same protection as anyone else's.</p><br>
+        <p>Iran will work with every delegation committed to genuine solutions. We have working paper language prepared. We have a coalition ready. What we will not accept is the appearance of progress dressed in voluntary language and empty promises.</p><br>
+        <p>We did not cause this crisis. We will not be excluded from its solution. Thank you.</p>
+      </div>
+      <div class="speech-meta">
+        <span class="tag">~90 seconds</span>
+        <span>Tone: Decisive, solution-forward, politically sharp — signals Iran is ready to lead a bloc and close a DR</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!-- SECTION 4: ALLIES & RIVALS -->
+<section id="allies">
+<div class="container">
+  <div class="section-header">
+    <div class="section-num">04 — Diplomatic Matrix</div>
+    <div class="section-title">Allies, Rivals & Neutrals</div>
+    <div class="section-desc">Know who to build coalitions with and who to watch carefully.</div>
+  </div>
+
+  <div class="ally-grid">
+    <div class="ally-row">
+      <div class="ally-country">🇨🇳 China</div>
+      <div><span class="ally-type type-ally">Strong Ally</span></div>
+      <div class="ally-note">Vandit Joshi. Both oppose Western-led accountability frameworks that bypass developing nations. China and Iran consistently co-vote on sovereignty, non-interference, and differentiated responsibilities. Build coalition here — China gives your bloc geopolitical weight.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇷🇺 Russia</div>
+      <div><span class="ally-type type-ally">Strong Ally</span></div>
+      <div class="ally-note">Sneh Khatri. Like China, Russia opposes Western-dominated frameworks. Shared interest in ensuring accountability mechanisms don't target developing/sanctioned states. Russia is also skeptical of interventionist legal instruments.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇩🇿 Algeria</div>
+      <div><span class="ally-type type-ally">Strong Ally</span></div>
+      <div class="ally-note">HRIDHAAN. MENA bloc partner — both heavily affected by desertification. Algeria and Iran share the African Union's advocacy for climate finance reparations and against conditionality. Natural leader partnership on Motion 3.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇵🇰 Pakistan</div>
+      <div><span class="ally-type type-ally">Strong Ally</span></div>
+      <div class="ally-note">Samruddhi Barve. Severely climate-vulnerable, lost 33% of land to 2022 floods. Devastated by displacement while receiving minimal climate finance. Pakistan and Iran share historical ties and G77 voting patterns. Strong ally on all motions.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇧🇩 Bangladesh</div>
+      <div><span class="ally-type type-ally">Strong Ally</span></div>
+      <div class="ally-note">Suhani Malhotra. Among the world's most climate-vulnerable — sea-level rise, cyclones, floods. Will strongly support Motion 2 and 4. Natural partner for women & children protections. Use Bangladesh's data in your speeches.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇸🇩 Sudan</div>
+      <div><span class="ally-type type-ally">Ally</span></div>
+      <div class="ally-note">Unrepresented (no delegate listed). Sudan faces both conflict and climate displacement — Darfur's crisis is partly driven by desertification. Iran can speak on Sudan's behalf on Motion 3.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇲🇦 Morocco</div>
+      <div><span class="ally-type type-ally">Ally</span></div>
+      <div class="ally-note">Prachi Das. MENA partner on desertification. Morocco has been proactive on climate (hosted COP22) and is affected by Saharan expansion. However, Morocco has diplomatic ties with the West — approach carefully.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇲🇻 Maldives</div>
+      <div><span class="ally-type type-ally">Ally</span></div>
+      <div class="ally-note">Dhairya Barot. Existential sea-level threat. Strong voice for Motion 2. Iran should express full solidarity. Maldives is a Muslim-majority country, strengthening people-to-people solidarity argument.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇿🇦 South Africa</div>
+      <div><span class="ally-type type-ally">Ally</span></div>
+      <div class="ally-note">ShauryaSinh B Jadeja. African Union voice; supports climate reparations and historical responsibility framework. Shares G77 positions. Build Africa-MENA coalition.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇧🇴 Bolivia</div>
+      <div><span class="ally-type type-ally">Ally</span></div>
+      <div class="ally-note">Khushi Pandya. Bolivia has been extremely vocal about "rights of Mother Earth" and climate justice — progressive Global South ally. Supports accountability framework for high-emission states.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇰🇪 Kenya</div>
+      <div><span class="ally-type type-ally">Ally</span></div>
+      <div class="ally-note">Ujaan Ghosh. African Union, facing drought and displacement. Partner on Motion 3 (desertification). Kenya has called for loss and damage finance — aligned with Iran's position.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇨🇺 Cuba</div>
+      <div><span class="ally-type type-ally">Ally</span></div>
+      <div class="ally-note">Kriya Shah. Cuba is also under US sanctions and consistently votes against US-led frameworks. Shares anti-imperialist positioning on climate justice. Strong bloc partner for sovereignty arguments.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇺🇸 USA</div>
+      <div><span class="ally-type type-rival">Rival</span></div>
+      <div class="ally-note">Aadit Nayak. Primary adversary. US has historically undermined binding climate frameworks, opposes Loss & Damage fund, and is the sanctioning power harming Iran's climate capacity. Expect opposition on every Iran-led clause.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇬🇧 UK</div>
+      <div><span class="ally-type type-rival">Rival</span></div>
+      <div class="ally-note">Heer Gautam. Part of the Western bloc that will push for accountability mechanisms that could be used interventionistically. Watch for clauses that embed conditionality.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇫🇷 France</div>
+      <div><span class="ally-type type-rival">Rival</span></div>
+      <div class="ally-note">Nevaan Jain. European bloc leader. Will push for strong monitoring mechanisms. France has been vocal on climate but also uses human rights as geopolitical leverage. Oppose sovereignty-undermining clauses.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇩🇪 Germany</div>
+      <div><span class="ally-type type-rival">Rival</span></div>
+      <div class="ally-note">Dhaneesha Arora. EU member, will advocate for strong accountability. Germany is a high emitter historically; Iran can use this in debates. Be firm on who owes whom.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇦🇺 Australia</div>
+      <div><span class="ally-type type-rival">Rival</span></div>
+      <div class="ally-note">Manav Philip. AUKUS partner, Five Eyes, strong Western bloc. Australia has actually been obstructionist on climate finance at multiple COPs. Iran should call this out.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇳🇴 Norway</div>
+      <div><span class="ally-type type-neutral">Watch</span></div>
+      <div class="ally-note">Dhruvi Shah. Norway is a petro-state that funds climate initiatives abroad while expanding oil domestically. Iran can expose this hypocrisy. Norway may push strong accountability frameworks — some aspects aligned with Iran, some not.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇯🇵 Japan</div>
+      <div><span class="ally-type type-neutral">Neutral</span></div>
+      <div class="ally-note">Akshata Bharti. Japan supports climate action but is firmly in the Western diplomatic orbit. Can be peeled away on specific technical issues like disaster risk frameworks. Approach diplomatically.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇮🇳 India</div>
+      <div><span class="ally-type type-neutral">Neutral-Ally</span></div>
+      <div class="ally-note">Prakhar Sharma. India is a key G77 voice and shares historical responsibility arguments. However, India-Iran relations are complex (sanctions compliance). India will likely be a coalition partner on most motions. Do not alienate.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇧🇷 Brazil</div>
+      <div><span class="ally-type type-neutral">Neutral-Ally</span></div>
+      <div class="ally-note">Jeanna Agarwal. Brazil is progressive on climate (Amazon protection, Lula's return) but is part of BRICS. Generally aligned on climate finance demands. Partner for Loss & Damage rhetoric.</div>
+    </div>
+    <div class="ally-row">
+      <div class="ally-country">🇨🇦 Canada</div>
+      <div><span class="ally-type type-rival">Rival</span></div>
+      <div class="ally-note">Swathi Yadav. Closely aligned with US on foreign policy. Canada has followed US sanctions on Iran. However, Canada talks big on climate — use this gap between rhetoric and action against them.</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- SECTION 5: CHIT CHAT -->
+<section id="chitchat">
+<div class="container">
+  <div class="section-header">
+    <div class="section-num">05 — Chit-Chat Q&A</div>
+    <div class="section-title">Questions to Ask Delegates in Informal Lobbying</div>
+    <div class="section-desc">Use these during unmoderated caucuses and hallway lobbying to probe, build alliances, or corner rivals.</div>
+  </div>
+
+  <div class="tip-box">
+    <div class="tip-head">💡 How to Use This Section</div>
+    In unmoderated caucus (chit-chat), your goal is threefold: (1) Build a coalition by finding common ground; (2) Probe rivals for weaknesses; (3) Gather intel on what blocs are forming. These questions serve all three purposes.
+  </div>
+
+  <div style="font-size:13px; color:var(--text-muted); margin-bottom:1rem; text-transform: uppercase; letter-spacing: 0.07em; font-weight:600;">POTENTIAL ALLIES — Coalition-Building Questions</div>
+  <div class="chit-grid">
+    <div class="chit-item">
+      <div class="chit-country">🇩🇿 Algeria (HRIDHAAN)</div>
+      <div class="chit-q">"Algeria and Iran are both watching our agricultural lands turn to desert. Should we co-sponsor a motion specifically naming the right to a non-desertified homeland as a human right? I believe we could bring the entire MENA bloc with us."</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇲🇻 Maldives (Dhairya Barot)</div>
+      <div class="chit-q">"Your nation may cease to exist within decades due to sea-level rise — a crisis caused by the world's largest emitters. Does the Maldives support making the Loss and Damage Fund legally binding, and would you co-draft language requiring its accessibility to all nations regardless of geopolitical status?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇵🇰 Pakistan (Samruddhi Barve)</div>
+      <div class="chit-q">"Pakistan lost a third of its land in the 2022 floods, received less than $10 billion in international aid, yet is expected to host millions of climate migrants. Do you support language that explicitly obligates the top 10 historical emitters to fund receiving-country infrastructure?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇧🇩 Bangladesh (Suhani Malhotra)</div>
+      <div class="chit-q">"Bangladesh is the world's most vulnerable large nation to sea-level rise and cyclones. Would Bangladesh support a clause defining climate displacement as a distinct legal category triggering automatic non-refoulement obligations on all member states?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇨🇳 China (Vandit Joshi)</div>
+      <div class="chit-q">"China and Iran both understand the danger of international frameworks that can be weaponized through conditionality. Would China support including explicit anti-conditionality language in the preamble — ensuring that climate finance and protection cannot be politicized?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇷🇺 Russia (Sneh Khatri)</div>
+      <div class="chit-q">"Russia has been consistent on the principle that international accountability mechanisms must not be used as instruments of interference in sovereign states. Would Russia support framing this accountability framework around the UN Charter's non-intervention principle?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇮🇳 India (Prakhar Sharma)</div>
+      <div class="chit-q">"India and Iran both know what it means to be asked to bear the consequences of a crisis we didn't cause. Would India support a resolution clause that explicitly quantifies the per-capita historical emissions of top emitters and uses this as the basis for financial obligation?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇰🇪 Kenya (Ujaan Ghosh)</div>
+      <div class="chit-q">"The African Great Green Wall is one of the most ambitious anti-desertification projects in history, yet it remains chronically underfunded. Would Kenya co-sponsor language mandating that 15% of the Loss and Damage Fund be allocated specifically to desertification reversal in the MENA and African Union regions?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇿🇦 South Africa (ShauryaSinh Jadeja)</div>
+      <div class="chit-q">"South Africa has called for climate reparations at the AU level. Iran supports this fully. Should we build language in this resolution that references the principle of ecological debt — the debt the industrialized world owes developing nations for using the atmosphere as a dump?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇨🇺 Cuba (Kriya Shah)</div>
+      <div class="chit-q">"Cuba knows, as Iran knows, what it means to face unilateral coercive measures while trying to protect your own people. Would Cuba support language that classifies unilateral sanctions preventing climate adaptation as a human rights violation under this framework?"</div>
+    </div>
+  </div>
+
+  <div style="font-size:13px; color:var(--text-muted); margin: 1.5rem 0 0.75rem; text-transform: uppercase; letter-spacing: 0.07em; font-weight:600;">RIVALS — Questions to Corner / Expose Hypocrisy</div>
+  <div class="chit-grid">
+    <div class="chit-item">
+      <div class="chit-country">🇺🇸 USA (Aadit Nayak)</div>
+      <div class="chit-q">"The United States is the world's largest cumulative historical emitter. It withdrew from the Paris Agreement under one administration, rejoined under another, and continues to impose sanctions that prevent developing nations from accessing green technology. How does the US reconcile this with calling for an accountability framework that applies to others?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇬🇧 UK (Heer Gautam)</div>
+      <div class="chit-q">"The United Kingdom industrialized on coal for over 150 years and built an empire partly through resource extraction from now climate-vulnerable nations. Does the UK acknowledge any historical financial responsibility to those former colonies now facing climate displacement?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇳🇴 Norway (Dhruvi Shah)</div>
+      <div class="chit-q">"Norway is the world's largest per-capita contributor to sovereign wealth through oil revenue, has one of the world's highest per-capita carbon footprints historically, and continues to grant new Arctic oil licenses. Does Norway support capping its own oil production as part of climate accountability?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇦🇺 Australia (Manav Philip)</div>
+      <div class="chit-q">"Australia is one of the world's top coal and LNG exporters, supplying fossil fuels that directly contribute to the sea-level rise threatening Pacific island nations — some of whom are Australia's neighbors. Does Australia support a binding commitment to phase out coal exports within this decade?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇫🇷 France (Nevaan Jain)</div>
+      <div class="chit-q">"France continues to finance fossil fuel projects in Africa through its development banks while also calling for accountability frameworks. Can France explain how this is consistent, and would France support including fossil fuel financing by wealthy nations as a category of human rights violation under this agenda?"</div>
+    </div>
+    <div class="chit-item">
+      <div class="chit-country">🇨🇦 Canada (Swathi Yadav)</div>
+      <div class="chit-q">"Canada has among the highest per-capita greenhouse gas emissions in the world and is expanding tar sands oil production. Yet Canada imposes sanctions on Iran that limit our capacity to access climate finance. How does Canada justify this position in a committee about protecting the displaced?"</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- SECTION 6: POIs -->
+<section id="poi">
+<div class="container">
+  <div class="section-header">
+    <div class="section-num">06 — Points of Information</div>
+    <div class="section-title">POIs to Raise During Speeches</div>
+    <div class="section-desc">POIs are questions you ask during another delegate's speech. Be sharp, be specific, and make them defend their position.</div>
+  </div>
+
+  <div class="warn-box">
+    <div class="warn-head">⚠ POI Strategy for Iran</div>
+    Always frame POIs to expose the gap between a country's rhetoric and its actions. For Western nations: gap between climate pledges and fossil fuel expansion / sanctions. For developing nations: probe their support for specific binding mechanisms rather than vague commitments. Keep POIs under 15 seconds — one punchy question.
+  </div>
+
+  <div style="font-size:13px; color:var(--text-muted); margin-bottom:1rem; text-transform: uppercase; letter-spacing: 0.07em; font-weight:600;">POIs to Target — Western Bloc</div>
+  <div class="poi-box">
+    <div class="poi-target">Against USA (Aadit Nayak)</div>
+    <div class="poi-q">"Point of Information: The delegate spoke of accountability. Would the United States agree to have its own historical emissions — the largest cumulative total in history — formally quantified as the basis for its financial obligation to climate-displaced persons under this framework?"</div>
+  </div>
+  <div class="poi-box">
+    <div class="poi-target">Against USA (Aadit Nayak)</div>
+    <div class="poi-q">"Point of Information: Does the United States recognize that its unilateral sanctions on Iran prevent our nation from importing solar panels, wind turbines, and green technology — directly impeding our capacity to reduce our own emissions and protect our climate-displaced populations?"</div>
+  </div>
+  <div class="poi-box">
+    <div class="poi-target">Against UK (Heer Gautam)</div>
+    <div class="poi-q">"Point of Information: The delegate mentions protection of displaced persons. Does the United Kingdom support the extension of non-refoulement protections to climate-displaced persons at its own borders — and if not, is its support for this framework merely theoretical?"</div>
+  </div>
+  <div class="poi-box">
+    <div class="poi-target">Against France (Nevaan Jain)</div>
+    <div class="poi-q">"Point of Information: France recently approved new deepwater oil exploration licenses. Does the delegate consider this consistent with France's stated support for protecting populations displaced by the very climate change that fossil fuel use accelerates?"</div>
+  </div>
+  <div class="poi-box">
+    <div class="poi-target">Against Australia (Manav Philip)</div>
+    <div class="poi-q">"Point of Information: Australia exports more coal than almost any other nation on Earth — coal burned by other nations that then contributes to the sea-level rise threatening Pacific island nations. Does Australia support a binding export accountability mechanism?"</div>
+  </div>
+  <div class="poi-box">
+    <div class="poi-target">Against Norway (Dhruvi Shah)</div>
+    <div class="poi-q">"Point of Information: Norway's sovereign wealth fund holds approximately $1.7 trillion — built almost entirely on oil revenues. Would Norway commit a defined percentage of this fund — say 5% — to the Loss and Damage Fund as part of its accountability contribution?"</div>
+  </div>
+  <div class="poi-box">
+    <div class="poi-target">Against Germany (Dhaneesha Arora)</div>
+    <div class="poi-q">"Point of Information: Germany reactivated coal power plants as recently as 2022. Does the delegate agree that this regression in emission commitments contributes to the very displacement this committee seeks to address, and would Germany support a coal phase-out timeline embedded in this resolution?"</div>
+  </div>
+
+  <div style="font-size:13px; color:var(--text-muted); margin: 1.5rem 0 0.75rem; text-transform: uppercase; letter-spacing: 0.07em; font-weight:600;">POIs to Probe — Neutral/Developing Nations</div>
+  <div class="poi-box">
+    <div class="poi-target">Against India (Prakhar Sharma)</div>
+    <div class="poi-q">"Point of Information: India is the world's third-largest emitter today. Would India accept that any framework for historical emitter accountability should have a phased inclusion clause for current large emitters — and would India be prepared to contribute to climate displacement funds based on present-day emission levels?"</div>
+  </div>
+  <div class="poi-box">
+    <div class="poi-target">Against China (Vandit Joshi)</div>
+    <div class="poi-q">"Point of Information: China is currently the world's largest annual emitter. Would China support language in this resolution that includes present-day emission levels — not only historical ones — as a basis for accountability contributions?"</div>
+  </div>
+  <div class="poi-box">
+    <div class="poi-target">Against Japan (Akshata Bharti)</div>
+    <div class="poi-q">"Point of Information: Japan continues to finance coal power plants in Southeast Asia through its Official Development Assistance. Does Japan support including export finance for fossil fuel projects as a category of action subject to accountability under this framework?"</div>
+  </div>
+
+  <div style="font-size:13px; color:var(--text-muted); margin: 1.5rem 0 0.75rem; text-transform: uppercase; letter-spacing: 0.07em; font-weight:600;">POIs to Support / Reinforce — Allied Nations</div>
+  <div class="poi-box">
+    <div class="poi-target">Supporting Maldives (Dhairya Barot)</div>
+    <div class="poi-q">"Point of Information: The delegate has presented a compelling case for sea-level displacement. Would the Maldives support including a clause that grants automatic temporary protected status to citizens of nations where over 50% of inhabited land becomes uninhabitable due to sea-level rise?"</div>
+  </div>
+  <div class="poi-box">
+    <div class="poi-target">Supporting Bangladesh (Suhani Malhotra)</div>
+    <div class="poi-q">"Point of Information: Bangladesh's experience demonstrates exactly why existing frameworks fail. Would the delegate support including measurable trigger thresholds — such as displacement of over 100,000 persons by a single climate event — that automatically activate international protection obligations?"</div>
+  </div>
+  <div class="poi-box">
+    <div class="poi-target">Supporting Algeria (HRIDHAAN)</div>
+    <div class="poi-q">"Point of Information: Algeria's data on Saharan desertification expansion mirrors Iran's experience with our own shrinking lakes and expanding arid zones. Would Algeria co-author a working paper specifically quantifying the economic loss per hectare of desertified land and using this as the basis for reparative climate finance?"</div>
+  </div>
+</div>
+</section>
+
+<!-- SECTION 7: GLOBAL CONTEXT -->
+<section id="global">
+<div class="container">
+  <div class="section-header">
+    <div class="section-num">07 — Global Context</div>
+    <div class="section-title">The Bigger Picture You Need to Know</div>
+    <div class="section-desc">Facts, frameworks, and key arguments to drop in debate for maximum impact.</div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Key International Frameworks to Reference</div>
+      <ul class="styled">
+        <li><strong>1951 Refugee Convention + 1967 Protocol:</strong> Defines refugee as fleeing persecution. Does NOT include climate. Iran wants this extended.</li>
+        <li><strong>Paris Agreement (2015):</strong> Acknowledges climate displacement in preamble but gives no binding protections</li>
+        <li><strong>Sendai Framework (2015–2030):</strong> Disaster risk reduction, non-binding, no refugee status</li>
+        <li><strong>Global Compact on Refugees (2018):</strong> Voluntary, includes climate language, no enforcement</li>
+        <li><strong>Global Compact for Safe Migration (2018):</strong> Voluntary, mentions climate migrants</li>
+        <li><strong>Loss and Damage Fund (COP28, 2023):</strong> Exists, severely underfunded, no binding contribution rules</li>
+        <li><strong>Kampala Convention (2009):</strong> Africa-only, binding IDPs protection — model for global framework</li>
+        <li><strong>Nansen Initiative (2015):</strong> Non-binding, addresses cross-border disaster displacement</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Devastating Statistics for Debate</div>
+      <ul class="styled">
+        <li>World Bank: <em>216 million</em> internal climate migrants by 2050 without action</li>
+        <li>UNHCR: <em>21.5 million</em> people displaced annually by weather hazards</li>
+        <li>The richest <em>1% of humanity</em> emit as much carbon as the poorest <em>50%</em> combined</li>
+        <li>G7 nations responsible for <em>50%</em> of all historical CO₂ emissions since industrialization</li>
+        <li>Iran's Lake Urmia: lost <em>90%</em> of its surface area; 6 million people affected</li>
+        <li>Pakistan: 2022 floods displaced <em>33 million</em> people — climate attribution confirmed</li>
+        <li>Bangladesh: <em>1 meter</em> of sea-level rise would displace 17 million people</li>
+        <li>Africa: responsible for <em>less than 4%</em> of global emissions but faces <em>most severe</em> climate impacts</li>
+        <li>Iran hosts <em>3–4 million</em> Afghan refugees — #1 in the world relative to GDP</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card card-gold" style="margin-top:1rem;">
+    <div class="card-title">Iran's Master Narrative — Weave This Through Everything</div>
+    <p>Iran is a country that <em>is already living the climate displacement crisis</em> — Lake Urmia has nearly vanished, our western provinces are buried in dust, our farmers abandon land that no longer yields. We host <em>millions of the world's refugees</em> while under crippling sanctions that prevent us from accessing the very technologies and funds needed to protect our own people. We are asked to comply with frameworks designed by the nations most responsible for causing this crisis, to be monitored by institutions they dominate, and to implement solutions we can barely afford. <strong>Iran is not the problem. Iran is the proof that the current system has failed.</strong></p>
+  </div>
+
+  <div class="grid-2" style="margin-top:1rem;">
+    <div class="card">
+      <div class="card-title">Arguments to Counter Western Positions</div>
+      <ul class="styled">
+        <li>When USA talks accountability: <em>"Accountability begins at home — the largest historical emitter must lead."</em></li>
+        <li>When EU talks monitoring: <em>"Monitoring mechanisms must not become surveillance tools against sovereign nations."</em></li>
+        <li>When any Western state mentions women's rights: <em>"We welcome this concern — now apply it equally to the women of Palestine, of Yemen, of nations bombed by Western arms."</em></li>
+        <li>When conditionality is implied: <em>"Human rights protection cannot be conditional. That is the very definition of conditionality violating human rights."</em></li>
+        <li>When sanctions aren't mentioned: <em>Bring them up. Every time.</em></li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Resolutions Language Iran Should Push For</div>
+      <ul class="styled">
+        <li><em>"Affirming</em> that states with disproportionate historical responsibility for climate change bear commensurate obligations..."</li>
+        <li><em>"Recognizing</em> that unilateral coercive economic measures impair states' capacities to adapt to climate change and protect climate-displaced populations..."</li>
+        <li><em>"Calling upon</em> all member states to extend non-refoulement protections to persons displaced by climate change and environmental degradation..."</li>
+        <li><em>"Establishing</em> a Special Rapporteur on Climate Displacement with a mandate to investigate state and corporate accountability..."</li>
+        <li><em>"Demanding</em> that the Loss and Damage Fund be made accessible to all nations without political conditionality..."</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:1rem; background: var(--surface2); border-color: var(--border-accent);">
+    <div class="card-title">What "Winning" Looks Like for Iran in This Committee</div>
+    <ul class="styled">
+      <li>A resolution that names <strong>historical emitters as primarily responsible</strong> for climate displacement</li>
+      <li>Language explicitly prohibiting <strong>conditionality on climate aid and protection</strong></li>
+      <li>A call to <strong>expand the 1951 Refugee Convention</strong> to include climate-displaced persons</li>
+      <li>Recognition of <strong>desertification-driven displacement</strong> as a specific human rights concern</li>
+      <li>Anti-sanctions language framed as a climate human rights issue</li>
+      <li>Strong gender-specific protections (Motion 2) that Iran can claim as a humanitarian win</li>
+      <li>No interventionist monitoring mechanisms that could be turned against developing nations</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<!-- SECTION: IRAN TODAY -->
+<section id="current">
+<div class="container">
+  <div class="section-header">
+    <div class="section-num">08 — Iran Today</div>
+    <div class="section-title">Current Affairs: Oil, Economy & What You Must Know</div>
+    <div class="section-desc">Delegates will ask you about this. Know it cold. These are real events as of April 2026.</div>
+  </div>
+
+  <div class="warn-box">
+    <div class="warn-head">⚠ Critical Awareness Note</div>
+    Iran has been through an extraordinary period of crisis since mid-2025. You represent the Islamic Republic's official government position. Know the facts, but in committee you frame them through Iran's lens: external aggression, illegal sanctions, and Western interference — not domestic failure.
+  </div>
+
+  <div class="card card-red" style="margin-bottom:1.5rem;">
+    <div class="card-title">The June 2025 "12-Day War" — What Happened</div>
+    <p>In June 2025, Israel — with US support — launched strikes on Iran's nuclear facilities at <strong>Fordow, Isfahan, and Natanz</strong>, and assassinated several senior IRGC commanders. Iran retaliated by striking a US military base in Qatar. The conflict lasted approximately 12 days. Iran suffered significant damage to its nuclear infrastructure and exposed serious defensive vulnerabilities. Iran's official position: this was an illegal act of aggression against a sovereign state in violation of the UN Charter.</p><br>
+    <p><strong>In committee:</strong> If asked about this — "Iran condemns the illegal military aggression committed against our sovereign territory in June 2025. It is precisely this kind of unilateral force that exposes why developing nations cannot trust accountability frameworks dominated by the same powers that bomb them."</p>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Iran's Oil Situation — Right Now</div>
+      <ul class="styled">
+        <li><strong>Production:</strong> Iran holds the world's <em>third-largest proven oil reserves</em>. Despite sanctions, Iran exported ~1.38 million barrels/day of crude to China in 2025 — a drop of only 7% from 2024</li>
+        <li><strong>China as sole buyer:</strong> China now accounts for ~90%+ of Iranian crude purchases. After Syria's collapse in late 2024, China became Iran's only crude oil buyer</li>
+        <li><strong>"Shadow Fleet":</strong> Iran uses hundreds of non-sanctioned tankers with disabled tracking systems, ship-to-ship transfers near Malaysia and Gulf of Oman, and front companies to evade sanctions — an elaborate covert supply chain</li>
+        <li><strong>Trump's "Maximum Pressure 2.0":</strong> Since February 2025, the Trump administration reimposed maximum pressure sanctions aimed at driving Iran's oil exports to zero. New sanctions announced weekly through April 2026 targeting tankers, refineries, and Chinese "teapot" refineries buying Iranian oil</li>
+        <li><strong>Revenue:</strong> Total energy export value estimated at ~$60 billion in 2025 — despite sanctions, largely because of the shadow fleet and Chinese demand</li>
+        <li><strong>Infrastructure decay:</strong> The bigger long-term threat to Iran's oil sector is not sanctions per se but chronic <em>underinvestment, aging oil fields, and inability to access modern drilling technology</em> — all caused by decades of sanctions</li>
+        <li><strong>Strait of Hormuz:</strong> Iran has repeatedly threatened to close the Strait — through which ~20% of global oil transits. This remains Iran's most powerful economic leverage card</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Iran's Economy — The Crisis in Numbers</div>
+      <ul class="styled">
+        <li><strong>Inflation:</strong> Exceeded <em>42–50%</em> in late 2025. Food inflation hit <em>72%</em> year-on-year. Medical goods up 50%</li>
+        <li><strong>Rial collapse:</strong> Before 1979 revolution: ~70 rials to $1. At 2015 JCPOA: ~32,000 rials/$1. January 2026: <em>1.5 million rials per $1</em> — a catastrophic depreciation</li>
+        <li><strong>GDP:</strong> Oil revenues represent ~25% of Iran's GDP; sanctions on this sector have compounding cascading effects on all other sectors</li>
+        <li><strong>China deal not delivering:</strong> Iran's 25-year, $400 billion strategic cooperation agreement with China (covering energy, telecom, transport) has not stabilized the economy</li>
+        <li><strong>Russia partnership:</strong> Iran-Russia strategic partnership signed early 2025 — also not producing tangible economic relief</li>
+        <li><strong>US Treasury admitted:</strong> In February 2026, US Treasury Secretary Scott Bessent acknowledged that US sanctions contributed directly to Iran's currency crisis</li>
+        <li><strong>Government response:</strong> New Central Bank governor appointed (Abdolnasser Hemmati); government ended preferential exchange rates for most imports; issued largest-ever denomination banknote (10 million rials)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card card-gold" style="margin-top:1rem;">
+    <div class="card-title">The 2025–2026 Protests — What You Must Know</div>
+    <p>Beginning <strong>December 28, 2025</strong>, Iran experienced its <em>largest nationwide protests since the 1979 Islamic Revolution</em>, spreading to all 31 provinces and over 200 cities. Unlike previous movements (Green Movement 2009, Women Life Freedom 2022), these protests cut across all classes: workers, teachers, students, bazaar merchants, pensioners, ethnic minorities.</p><br>
+    <p><strong>Trigger:</strong> The rial's collapse, 42%+ inflation, food prices up 72%, and the government ending subsidized exchange rates for importers. Shopkeepers in Tehran's Grand Bazaar walked out on January 6, 2026 — a historically significant act.</p><br>
+    <p><strong>Government response:</strong> Security forces used live fire; internet shut down from January 8; hundreds killed (some estimates 500+), thousands arrested. The regime blamed the US and Israel for instigating protests.</p><br>
+    <p><strong>Nuclear context:</strong> Protests came in the wake of the June 2025 war with Israel, which exposed Iran's military vulnerabilities and shattered a brief post-war "national unity" moment.</p><br>
+    <p><strong>In committee — Iran's official line:</strong> "The social and economic difficulties faced by our people are the direct result of illegal unilateral sanctions imposed by Western powers over decades. The international community's failure to recognize the human rights dimension of economic warfare against civilian populations is precisely why we need binding frameworks — not just for climate displacement, but for all forms of externally-imposed suffering."</p>
+  </div>
+
+  <div class="grid-2" style="margin-top:1rem;">
+    <div class="card">
+      <div class="card-title">Nuclear Program — Status 2025/26</div>
+      <ul class="styled">
+        <li>US-Israeli strikes in June 2025 damaged nuclear sites at <strong>Fordow, Isfahan, Natanz</strong></li>
+        <li>Iran says it has <strong>"reconstructed everything"</strong> — Foreign Minister Abbas Araghchi's statement</li>
+        <li><strong>IAEA access:</strong> Iran and IAEA in ongoing dispute over monitoring access post-strikes</li>
+        <li><strong>Nuclear talks:</strong> Iran-US indirect negotiations began April 2025 via Oman; collapsed after June war; tentatively being discussed again</li>
+        <li><strong>Iran's red line:</strong> Will not fully dismantle enrichment program; seeks sanctions relief first</li>
+        <li><strong>UN Snapback:</strong> UK, France, Germany triggered snapback sanctions in September 2025 — reimposing pre-JCPOA UN sanctions targeting nuclear and ballistic missile programs</li>
+        <li><strong>FATF blacklist:</strong> Iran placed back on FATF blacklist October 2024 — further restricting banking</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Likely Questions You'll Be Asked — and How to Answer</div>
+      <ul class="styled">
+        <li><strong>"How can Iran advocate for human rights when it killed protesters?"</strong> → "Iran faces extraordinary external pressure. We will address domestic challenges through dialogue. But this committee is about climate displacement, and deflecting to domestic politics is a tactic to avoid discussing who caused climate change."</li>
+        <li><strong>"Does Iran's oil production contradict your climate stance?"</strong> → "Iran, like all developing nations, has the right to use its natural resources to develop. The Common but Differentiated Responsibilities principle exists precisely for this reason. The US emitted far more per capita for 150 years."</li>
+        <li><strong>"How do you justify selling oil via shadow fleets?"</strong> → "Iran has the right to trade its natural resources. Sanctions that prevent us from doing so legally are themselves illegal under international trade law and violate our people's human rights."</li>
+        <li><strong>"What about the June 2025 war?"</strong> → "Iran was the victim of illegal military aggression. That aggression further destroyed our economy and harmed our people's capacity to respond to climate threats — a double violation of human rights."</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tip-box">
+    <div class="tip-head">💡 How to Use This in Committee</div>
+    <p>You don't volunteer the protests or the war. But if a rival delegate raises them to discredit Iran, you pivot immediately: <em>"I'm glad the delegate raised Iran's domestic situation — it proves exactly why we need binding legal frameworks that protect populations from external economic warfare. US sanctions contributed directly to our currency crisis, per the US Treasury's own admission in February 2026. If that is not a human rights violation worthy of this committee's attention, I don't know what is."</em></p>
+  </div>
+</div>
+</section>
+
+<!-- SECTION: GSL SPEECHES -->
+<section id="gsl">
+<div class="container">
+  <div class="section-header">
+    <div class="section-num">09 — General Speakers' List</div>
+    <div class="section-title">Two GSL Speeches</div>
+    <div class="section-desc">GSL speeches set the overall tone for Iran's position on the entire agenda. These are your opening statements — broad, thematic, powerful. Typically 60–90 seconds. One opening, one secondary.</div>
+  </div>
+
+  <div class="tip-box">
+    <div class="tip-head">💡 GSL Strategy</div>
+    Your first GSL speech should establish Iran's core identity in this debate: victim of climate change AND sanctions, sovereign nation, advocate for the Global South. Your second (if you get one) should be more targeted — pick up on what other delegates have said and rebut the Western narrative directly.
+  </div>
+
+  <div class="card card-accent" style="margin-bottom:1.5rem;">
+    <div class="card-title">GSL Speech 1 — Primary Opening Statement</div>
+    <div class="speech-box" style="margin-top:0.75rem;">
+      <div class="speech-text">
+        <p>Honorable Chair, distinguished delegates —</p><br>
+        <p>The Islamic Republic of Iran comes to this committee not as a bystander, not as an observer, but as a nation that is already living the reality that this agenda describes.</p><br>
+        <p>Lake Urmia — once the sixth-largest saltwater lake on Earth — has shrunk by ninety percent. Our western provinces are buried in dust storms every season. Our farmers abandon land that no longer yields, their wells gone dry, their livelihoods gone. And in Sistan-Baluchestan, the wind blows for one hundred and twenty days straight — not a breeze, but a wall of sand — making entire communities uninhabitable for months at a time.</p><br>
+        <p>These people are displaced. And yet, under the international legal order as it currently stands, they do not exist. There is no convention. No protocol. No legal status. No protection. They are invisible to the law.</p><br>
+        <p>Simultaneously, Iran is subjected to the most comprehensive sanctions regime in modern history — sanctions that prevent us from importing green technology, from accessing international climate finance, from building the adaptation infrastructure our people desperately need. The very nations most responsible for the emissions driving this crisis are the same nations that impose sanctions preventing us from responding to it.</p><br>
+        <p>This is not a coincidence. This is a system designed to extract maximum advantage from those with the least power. Iran will not accept it — and neither should this Council.</p><br>
+        <p>We call on this committee to build a framework of genuine justice: binding accountability for historical emitters, unconditional access to climate finance, and full legal recognition of every person displaced by a crisis they did not create. This is not charity. This is obligation. Thank you.</p>
+      </div>
+      <div class="speech-meta">
+        <span class="tag">~90 seconds</span>
+        <span>Tone: Authoritative, emotional, ends with a demand — not a request</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card card-gold">
+    <div class="card-title">GSL Speech 2 — Secondary / Rebuttal GSL</div>
+    <div class="speech-box" style="margin-top:0.75rem;">
+      <div class="speech-text">
+        <p>Honorable Chair —</p><br>
+        <p>Having listened carefully to the statements of this body, Iran wishes to address a pattern it observes with deep concern: powerful states speaking eloquently about accountability while studiously avoiding accountability for themselves.</p><br>
+        <p>We have heard delegates from high-emission nations speak of protecting displaced populations. We commend the sentiment. But let us name what is happening in the world right now: the Loss and Damage Fund created at COP28 — the only existing mechanism to compensate nations for climate damage they did not cause — remains critically underfunded, its pledges largely voluntary, its access restricted. Meanwhile, the nations that made the pledges continue to license new fossil fuel exploration, expand oil production, and export coal to developing nations while claiming climate leadership in chambers like this one.</p><br>
+        <p>Iran has also noted attempts to use human rights language as geopolitical leverage. Let us be precise: human rights frameworks exist to protect populations, not to give powerful states a pretext to intervene in countries whose policies they dislike. Any mechanism built by this Council must be immune to such weaponization.</p><br>
+        <p>Iran also draws the Council's attention to an inconvenient fact: the United States Treasury Secretary acknowledged in February 2026 that US sanctions contributed directly to Iran's economic crisis and currency collapse. If economic coercion that drives inflation to fifty percent, collapses a currency, and forces families to choose between food and medicine is not a human rights violation — then this committee's definition of human rights is far too narrow.</p><br>
+        <p>Iran remains committed to a resolution that is binding, equitable, and built on the principle that those who caused this crisis must lead in fixing it. We invite all delegations serious about climate justice — not just climate rhetoric — to work with us. Thank you.</p>
+      </div>
+      <div class="speech-meta">
+        <span class="tag">~90–100 seconds</span>
+        <span>Tone: Sharp, precision-targeted rebuttal — use after you've heard Western delegates speak</span>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- SECTION: PAPERWORK -->
+<section id="paperwork">
+<div class="container">
+  <div class="section-header">
+    <div class="section-num">10 — Paperwork</div>
+    <div class="section-title">Working Paper, Draft Resolution & Amendments</div>
+    <div class="section-desc">Everything you need to write, co-sponsor, and defend committee paperwork as Iran.</div>
+  </div>
+
+  <div class="tip-box">
+    <div class="tip-head">💡 Quick Explainer: WP → DR → Resolution</div>
+    <p>A <strong>Working Paper (WP)</strong> is an informal draft — no formal formatting needed, used to negotiate ideas. A <strong>Draft Resolution (DR)</strong> is the formal, formatted version that gets voted on. DRs have three parts: <em>Preamble</em> (context, existing frameworks, recognizing problems) using preambulatory phrases, and <em>Operative Clauses</em> (what the committee actually decides to do) using operative phrases. Iran should aim to be a <strong>main sponsor</strong> of a DR, not just a signatory.</p>
+  </div>
+
+  <div class="card card-accent" style="margin-bottom:1.5rem;">
+    <div class="card-title">Iran's Ideal Working Paper — Key Clauses to Push For</div>
+    <p style="margin-bottom:1rem; color:var(--text-muted); font-size:13px;">These are the substantive ideas Iran should advocate for in any WP negotiation. Use these to shape the text before it becomes a DR.</p>
+
+    <div style="border-top:1px solid var(--border); padding-top:1rem; margin-top:0.5rem;">
+      <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent2); font-weight:700; margin-bottom:0.75rem;">Preamble — Iran's Priority Language</div>
+      <ul class="styled">
+        <li><em>Recognizing</em> that climate displacement disproportionately affects developing nations and communities that have contributed least to global greenhouse gas emissions</li>
+        <li><em>Affirming</em> the principle of Common but Differentiated Responsibilities and Respective Capabilities (CBDRRC) as established in the UNFCCC</li>
+        <li><em>Deeply concerned</em> that existing international legal instruments, including the 1951 Refugee Convention and its 1967 Protocol, do not provide adequate protection for persons displaced by climate change and environmental degradation</li>
+        <li><em>Acknowledging</em> that unilateral coercive economic measures imposed by some states against others impair the capacity of affected nations to adapt to climate change and protect their climate-vulnerable populations</li>
+        <li><em>Recalling</em> that the right to a clean, healthy, and sustainable environment was recognized as a human right by the United Nations General Assembly in resolution 76/300 (2022)</li>
+        <li><em>Noting with concern</em> the accelerating desertification of the Middle East, North Africa, and Sub-Saharan African regions and its documented contribution to population displacement and violations of economic and social rights</li>
+        <li><em>Acknowledging</em> that women and children face heightened vulnerability in climate displacement contexts and require dedicated protection mechanisms</li>
+        <li><em>Recognizing</em> that stateless persons and undocumented individuals displaced by climate change exist in a legal protection vacuum requiring urgent remediation</li>
+      </ul>
+    </div>
+
+    <div style="border-top:1px solid var(--border); padding-top:1rem; margin-top:1rem;">
+      <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent2); font-weight:700; margin-bottom:0.75rem;">Operative Clauses — Iran's Priority Actions</div>
+      <ul class="styled">
+        <li><em>1. Calls upon</em> all member states to immediately extend non-refoulement protections to persons displaced across international borders by climate change and environmental degradation, regardless of their documentation status</li>
+        <li><em>2. Urges</em> the Office of the United Nations High Commissioner for Refugees (UNHCR) to formally expand its mandate to include climate-displaced persons and to develop operational guidelines for their protection within 18 months</li>
+        <li><em>3. Recommends</em> the establishment of a Special Rapporteur on the Human Rights of Climate-Displaced Persons, with a mandate to investigate, document, and report on state and corporate accountability for climate displacement</li>
+        <li><em>4. Requests</em> the UN Secretary-General to convene an intergovernmental working group to draft a Protocol to the 1951 Refugee Convention explicitly defining and protecting the legal status of climate-displaced persons, including stateless and undocumented individuals</li>
+        <li><em>5. Strongly urges</em> historically high-emission states to provide unconditional, accessible, and adequate financing to the Loss and Damage Fund established at COP28, with a minimum annual contribution target proportional to cumulative historical emissions</li>
+        <li><em>6. Calls upon</em> all member states to refrain from imposing unilateral coercive economic measures that impair other states' capacities to adapt to climate change or to protect climate-vulnerable populations</li>
+        <li><em>7. Encourages</em> the establishment of a Regional Climate Displacement Early Warning System for the Middle East, North Africa, and Sub-Saharan Africa to monitor and respond to desertification-driven displacement</li>
+        <li><em>8. Decides</em> to establish gender-responsive protocols ensuring that women and children displaced by climate change receive specialized protection, legal assistance, and access to education and healthcare services, without discrimination</li>
+        <li><em>9. Calls for</em> the unconditional transfer of green adaptation technologies from developed to developing nations, recognizing that technology access is a prerequisite for meaningful climate action and displacement prevention</li>
+        <li><em>10. Affirms</em> that any international framework for climate-displaced persons must respect the sovereign equality of all member states and may not be used as a pretext for political conditionality or interference in the internal affairs of states</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Clauses Iran Should Block / Amend</div>
+      <ul class="styled">
+        <li>Any operative clause creating an <strong>international monitoring body</strong> with power to investigate individual member states without their consent — Iran will push to make this advisory-only</li>
+        <li>Language that makes climate finance or refugee protection <strong>conditional</strong> on recipient states' behavior or compliance with Western political demands</li>
+        <li>Clauses that define the accountability framework's scope in a way that <strong>targets present-day emissions equally</strong> with historical emissions — Iran is a medium emitter and would be unfairly hit</li>
+        <li>Any language that could be read as endorsing <strong>unilateral sanctions</strong> as legitimate tools of climate enforcement</li>
+        <li>Mechanisms that would require <strong>intrusive border reporting</strong> on refugee and displaced person movements — sovereignty concern</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Amendment Strategy</div>
+      <ul class="styled">
+        <li>If a Western-led DR passes that contains conditionality language → <strong>friendly amendment</strong> to add: "without political conditionality or preconditions inconsistent with the principles of state sovereignty"</li>
+        <li>If a DR on Motion 2 omits the Loss and Damage Fund → <strong>operative amendment</strong> adding a clause linking sea-level displacement protections to binding Loss and Damage Fund contributions</li>
+        <li>If a DR on Motion 4 creates a monitoring body → <strong>amendment</strong> specifying it operates "in cooperation with and with the consent of member states"</li>
+        <li>If any DR lacks anti-sanctions language → <strong>introduce a preambulatory amendment</strong> recognizing that coercive economic measures impair climate adaptation capacity</li>
+        <li><strong>Blocking strategy:</strong> If a DR is fundamentally opposed to Iran's positions, organize the G77/China/Russia/Cuba bloc to vote No or abstain — deny it the votes it needs</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card card-gold" style="margin-top:1rem;">
+    <div class="card-title">Preambulatory & Operative Phrases — Quick Reference</div>
+    <div class="grid-2" style="margin-top:0.75rem;">
+      <div>
+        <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.07em; color:var(--accent); font-weight:700; margin-bottom:0.5rem;">Preamble (stronger → weaker)</div>
+        <ul class="styled">
+          <li><strong>Alarmed by</strong> — most urgent</li>
+          <li><strong>Deeply concerned</strong> — strong concern</li>
+          <li><strong>Emphasizing / Stressing</strong> — key point</li>
+          <li><strong>Affirming / Reaffirming</strong> — existing principle</li>
+          <li><strong>Recognizing / Acknowledging</strong> — factual</li>
+          <li><strong>Noting / Aware of</strong> — weakest, neutral</li>
+        </ul>
+      </div>
+      <div>
+        <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.07em; color:var(--accent); font-weight:700; margin-bottom:0.5rem;">Operative (stronger → weaker)</div>
+        <ul class="styled">
+          <li><strong>Demands / Condemns</strong> — strongest (rare in UNHRC)</li>
+          <li><strong>Strongly urges / Calls upon</strong> — strong request</li>
+          <li><strong>Decides / Establishes</strong> — creates binding action</li>
+          <li><strong>Recommends / Requests</strong> — formal ask</li>
+          <li><strong>Encourages / Invites</strong> — softer, persuasive</li>
+          <li><strong>Notes / Expresses hope</strong> — weakest</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:1rem;">
+    <div class="card-title">Iran's Ideal Coalition for a DR</div>
+    <ul class="styled">
+      <li><strong>Main sponsors (write together):</strong> Iran, Algeria, China, Pakistan, Bangladesh, Bolivia, South Africa, Cuba, Kenya</li>
+      <li><strong>Signatories to recruit:</strong> Russia, Maldives, Morocco, Indonesia, Vietnam, Brazil, India, Benin, Angola, Ghana, Malawi, Burundi, Gambia</li>
+      <li><strong>Swing votes to lobby:</strong> Japan (on technology transfer language), Netherlands (on legal framework), Germany (if sanctions language softened), South Korea (on gender-responsive protocols)</li>
+      <li><strong>Target: 2/3 majority</strong> — with China/Russia + G77, this is achievable if the draft avoids alienating swing votes</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<footer>
+  UNHRC · Islamic Republic of Iran · Climate Displacement Study Guide · Compiled for Jasnoor Kaur<br>
+  <span style="opacity:0.4;">For academic MUN use only · Research current to April 2026</span>
+</footer>
+
+<script>
+function showMotion(n) {
+  // Update all tab buttons
+  const allTabs = document.querySelectorAll('.motion-tab');
+  allTabs.forEach(t => {
+    t.classList.remove('active');
+    // reset debate tab colours when not active
+    if (t.getAttribute('onclick') && parseInt(t.getAttribute('onclick').match(/\d+/)[0]) > 4) {
+      t.style.background = 'transparent';
+      t.style.borderColor = 'rgba(240,192,64,0.3)';
+      t.style.color = '#f0c040';
+    }
+  });
+
+  // Find and activate the clicked tab
+  allTabs.forEach(t => {
+    const match = t.getAttribute('onclick') && t.getAttribute('onclick').match(/\d+/);
+    if (match && parseInt(match[0]) === n) {
+      t.classList.add('active');
+      if (n > 4) {
+        // debate tab active style
+        t.style.background = 'var(--accent2)';
+        t.style.borderColor = 'var(--accent2)';
+        t.style.color = '#000';
+      } else {
+        t.style.background = '';
+        t.style.borderColor = '';
+        t.style.color = '';
+      }
+    }
+  });
+
+  // Show/hide content panels
+  document.querySelectorAll('.motion-content').forEach((c, i) => {
+    c.classList.toggle('active', i === n - 1);
+  });
+}
+</script>
+</body>
+</html>
